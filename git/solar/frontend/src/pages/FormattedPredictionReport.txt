@@ -1,0 +1,24 @@
+# Prediction Report
+
+**Location**: Alwar, Rajasthan  
+**Latitude**: 27.0238  
+**Longitude**: 74.2179  
+**Algorithm Used**: Advanced ML Model  
+**Suitability Score**: 94.34  
+**Class**: Excellent  
+**Sunlight Availability**: High  
+**Geographic Suitability**: Excellent  
+**Estimated Annual Energy Generation**: 2830 kWh  
+**Energy Requirement Coverage**: Covers 80% of typical household needs  
+**Government Incentives**: Available  
+**Estimated Installation Cost**: ₹93440 (after subsidy)  
+**Maintenance Accessibility**: Easy  
+**Environmental/Climatic Suitability**: Ideal  
+**Electrical Infrastructure**: Ready  
+
+**Energy Forecast (Next 5 Years)**:
+- Year 1: 75.47 kWh
+- Year 2: 80.19 kWh
+- Year 3: [To be calculated]
+- Year 4: [To be calculated]
+- Year 5: [To be calculated]

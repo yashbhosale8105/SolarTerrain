@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+
+# Model & database
+*.pkl
+*.db
+
+# Env
+.env
+
+# Editor
+.vscode/
+
+# Uploads
+backend/uploads/
+
+# Dataset
+dataset/
+dataset - Copy/
+
+# Node
+node_modules/
+
+# Test outputs
+*.pdf

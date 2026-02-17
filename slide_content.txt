@@ -1,0 +1,33 @@
+Slide 1: Technologies Used
+- Frontend:
+  - React (solarterrain-frontend directory)
+  - Material-UI for UI components
+  - React Router for navigation
+  - Chart.js for data visualization
+- Backend:
+  - FastAPI (Python) (backend directory)
+  - SQLite database with async access
+  - Authentication & Security: Passlib, bcrypt, python-jose
+- Data Visualization:
+  - Chart.js integrated in frontend components
+- Machine Learning:
+  - Implemented in ml_model/solar_suitability_model.py
+  - Models: XGBoost, Random Forest, Gradient Boosting, SVR
+  - Dataset: dataset/solar_suitability_dataset.csv
+
+Slide 2: Methodology - XGBoost Algorithm
+- Advanced gradient boosting algorithm used for solar suitability prediction
+- Key Features:
+  - Sequential learning with gradient-based optimization
+  - L1 and L2 regularization to prevent overfitting
+  - Sparsity-aware tree construction handling missing data
+  - Parallel processing for faster training
+  - Optimized memory usage with column block structure
+- Benefits:
+  - Superior accuracy and lower error rates
+  - Computational efficiency and scalability
+  - Robust feature handling and automatic missing value imputation
+- Application:
+  - Handles complex environmental, geographic, and socio-economic features
+  - High-dimensional data with 19 input features
+  - Provides reliable and scalable solar terrain suitability predictions

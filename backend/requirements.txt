@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+passlib==1.7.4
+python-jose[cryptography]
+bcrypt==4.0.1
+reportlab
+fpdf2
+httpx
+pytest
+databases
+aiosqlite
+fastapi-mail

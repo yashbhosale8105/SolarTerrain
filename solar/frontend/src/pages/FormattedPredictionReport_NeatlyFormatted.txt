@@ -1,0 +1,27 @@
+# Prediction Report
+
+**Location**: Amini, Lakshadweep  
+**Latitude**: 10.5667  
+**Longitude**: 72.6417  
+**Algorithm Used**: Advanced ML Model  
+**Suitability Score**: 94.33  
+**Class**: Excellent  
+**Sunlight Availability**: High  
+**Geographic Suitability**: Excellent  
+**Estimated Annual Energy Generation**: 2830 kWh  
+**Energy Requirement Coverage**: Covers 80% of typical household needs  
+**Government Incentives**: Available  
+**Estimated Installation Cost**: ₹94,330 (after subsidy)  
+**Maintenance Accessibility**: Easy  
+**Environmental/Climatic Suitability**: Ideal  
+**Electrical Infrastructure**: Ready  
+
+### Energy Forecast (Next 5 Years):
+- **Year 1**: 75.36 kWh
+- **Year 2**: 80.18 kWh
+- **Year 3**: 84.90 kWh
+- **Year 4**: 89.61 kWh
+- **Year 5**: 94.33 kWh
+
+**Estimated CO₂ Saved**: 68.15 kg/year  
+**Recommendation**: Highly recommended for solar installation

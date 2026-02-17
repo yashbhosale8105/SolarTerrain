@@ -1,0 +1,5 @@
+<<<<<<<
+          navigate(`/subsidies/select?state=${encodeURIComponent(formData.state)}&city=${encodeURIComponent(formData.city)}`);
+=======
+          navigate(`/subsidies/select?state=${encodeURIComponent(formData.state)}&city=${encodeURIComponent(formData.city)}&systemCapacity=${encodeURIComponent(formData.systemCapacity)}`);
+>>>>>>>
